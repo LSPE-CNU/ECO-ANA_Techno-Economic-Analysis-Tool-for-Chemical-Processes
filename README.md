@@ -14,7 +14,7 @@ LSPE@CNU: https://sites.google.com/view/rohgroup
 
 Current version: **1.0.0** · Install with `pip install ecoana`
 
-Paper: H. Choi, S. Lee, J. Kim, K. Roh, SoftwareX 37 (2027) 103302. https://doi.org/10.1016/j.softx.2026.103302 — see Citation.
+Paper: H. Choi, S. Lee, J. Kim, K. Roh, SoftwareX 37 (2027) 103302. https://doi.org/10.1016/j.softx.2026.103302 
 
 ## Repository structure
 
